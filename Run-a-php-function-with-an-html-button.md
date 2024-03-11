@@ -4,15 +4,11 @@
     PHP Function:
 
     ابتدا یک فایل PHP به نام function.php ایجاد کنید و در آن یک فانکشن ساده تعریف کنید که مثلاً یک متن را چاپ کند.
-`<?php
- 
-    echo "Hello, World!";
-
+`    echo "Hello, World!";
     $path = "E:\htdocs\img\images";
     exec("EXPLORER /E,$path");
-?>`
+`
 ### HTML Button:
-
 سپس یک فایل HTML به نام index.html ایجاد کرده و یک دکمه با id خاص برای اجرای فانکشن PHP در این فایل قرار دهید.
 `<!DOCTYPE html>
 <html>
